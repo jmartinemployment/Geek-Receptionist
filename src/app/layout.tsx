@@ -6,8 +6,7 @@ import { Navbar } from "@/components/navbar";
 import "./globals.css";
 import { cn } from "@/lib/utils";
 
-// Two faces: Sora for headings, Geist as --font-sans for everything else. geekatyourspot.com uses Figtree for the second of
-// those; this site does not, and the import that said otherwise was never used.
+// Two faces: Sora for headings, Geist as --font-sans for everything else.
 const sora = Sora({ subsets: ["latin"], display: "swap", variable: "--font-sora", weight: ["400", "500", "600", "700"] });
 const geist = Geist({subsets:['latin'],variable:'--font-sans'});
 
